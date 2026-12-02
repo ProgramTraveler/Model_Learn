@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="420" viewBox="0 0 1000 420">
+<rect width="1000" height="420" fill="#fff"/><g font-family="Arial, sans-serif" fill="#172b4d"><text x="40" y="45" font-size="24" font-weight="bold">从错误现象选择 Head 对照候选</text><text x="40" y="78" font-size="16">固定数据、冻结模块和评估规则；箭头表示待验证的假设，不表示已确认原因</text>
+<g font-size="18"><rect x="40" y="105" width="400" height="55" rx="8" fill="#e8f1ff"/><text x="55" y="139">位置与布局相关的反复混淆</text><text x="465" y="139">→ 2×2 分区平均 + Linear</text>
+<rect x="40" y="175" width="400" height="55" rx="8" fill="#e8f1ff"/><text x="55" y="209">全局特征需要更复杂的组合</text><text x="465" y="209">→ 全局平均 + MLP</text>
+<rect x="40" y="245" width="400" height="55" rx="8" fill="#e8f1ff"/><text x="55" y="279">细边界或小间隙相关错误</text><text x="465" y="279">→ 比较 P4 与 P5</text>
+<rect x="40" y="315" width="400" height="55" rx="8" fill="#e8f1ff"/><text x="55" y="349">需要加工相邻位置的关系</text><text x="465" y="349">→ 池化前比较 3×3 卷积</text></g><text x="40" y="400" font-size="16">共同检查漏判、误报、场景、稳定性及成本；先排查数据与训练。</text></g></svg>
