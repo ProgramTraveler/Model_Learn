@@ -218,6 +218,8 @@ A/E与B/C分别回答MLP在两种输入表示下是否有收益；A/B与E/C分�
 
 <a id="paired-feature-diagnosis"></a>
 
+三视角任务中，保留区域与视角区别、以及后续如何组合线索，见[三视角 Head 设计](11_三视角分类Head设计.md#2-保留线索与组合线索)。
+
 ## 比较同一批图片：哪些错误被修复，哪些新出现
 
 ![全局与分区结果按同一张图片配对比较](assets/10-paired-feature-diagnosis.svg)
