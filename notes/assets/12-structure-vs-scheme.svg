@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="350" viewBox="0 0 1000 350" role="img" aria-labelledby="title desc">
+<title id="title">模型结构与完整方案</title><desc id="desc">完整方案包含任务、数据、模型结构、训练和评估，其中模型结构包含特征提取和分类模块。</desc>
+<rect width="1000" height="350" rx="16" fill="#f7f9fc"/><g font-family="PingFang SC, Microsoft YaHei, sans-serif" fill="#17324a" text-anchor="middle">
+<rect x="24" y="20" width="952" height="300" rx="16" fill="#eff6ff" stroke="#6094c6" stroke-width="2"/><text x="500" y="53" font-size="22" font-weight="bold">完整模型方案：围绕任务组织各部分</text>
+<g fill="#fff" stroke="#94a9bb"><rect x="50" y="90" width="175" height="155" rx="10"/><rect x="240" y="90" width="175" height="155" rx="10"/><rect x="430" y="90" width="175" height="155" rx="10"/><rect x="620" y="90" width="145" height="155" rx="10"/><rect x="780" y="90" width="170" height="155" rx="10"/></g>
+<rect x="430" y="90" width="175" height="155" rx="10" fill="#dff2e7" stroke="#5b9c75" stroke-width="2"/>
+<g font-size="19" font-weight="bold"><text x="137" y="125">任务与约束</text><text x="327" y="125">数据</text><text x="517" y="125">模型结构</text><text x="692" y="125">训练</text><text x="865" y="125">评估</text></g>
+<g font-size="14"><text x="137" y="158">图片 → 类别</text><text x="137" y="184">效果与速度要求</text><text x="327" y="158">图片与标签</text><text x="327" y="184">训练 / 评估划分</text><text x="517" y="158">特征提取模块</text><text x="517" y="184">↓</text><text x="517" y="210">分类模块</text><text x="692" y="158">损失函数</text><text x="692" y="184">优化器等</text><text x="865" y="158">准确率等指标</text><text x="865" y="184">错误与耗时</text></g>
+<text x="500" y="287" font-size="15">例子：图片分类任务；具体选择需要结合实际条件</text></g></svg>

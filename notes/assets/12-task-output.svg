@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="310" viewBox="0 0 1000 310" role="img" aria-labelledby="t d">
+<title id="t">任务输出如何影响设计</title><desc id="d">比较图片分类和目标检测的输入、问题、输出与评价关注点。</desc><rect width="1000" height="310" rx="16" fill="#f7f9fc"/>
+<g font-family="PingFang SC, Microsoft YaHei, sans-serif" fill="#17324a" text-anchor="middle"><text x="500" y="35" font-size="21" font-weight="bold">同样输入图片，不同任务需要不同输出</text>
+<g fill="#dbeafe" stroke="#79a4cc"><rect x="35" y="70" width="435" height="200" rx="12"/><rect x="530" y="70" width="435" height="200" rx="12"/></g>
+<g font-size="20" font-weight="bold"><text x="252" y="105">图片分类</text><text x="747" y="105">目标检测</text></g>
+<g font-size="16"><text x="252" y="142">问题：图片属于什么类别？</text><text x="747" y="142">问题：有哪些对象？分别在哪里？</text><text x="252" y="179">输出：整张图的类别分数</text><text x="747" y="179">输出：对象类别、位置与分数</text><text x="252" y="224">评估关注：分类是否正确</text><text x="747" y="224">评估关注：类别和位置是否正确</text></g></g></svg>
