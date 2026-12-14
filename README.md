@@ -169,7 +169,7 @@ python src/inspect_parameters.py narrow_road_dataset/images/new_image.jpg \
 
 ### 2026-12-14：输入分辨率与细节
 
-继续[Backbone 选择与设计](notes/13_Backbone选择与设计.md)：通过 640×640 缩放到 320×320 的教学例子，说明小标记占据的像素减少可能影响细节辨别。下一步根据反馈讨论提高分辨率的计算与资源代价；未运行实际实验。
+继续[Backbone 选择与设计](notes/13_Backbone选择与设计.md)：讨论分辨率、输出接口及多层特征；认识 CNN 与视觉 Transformer，解释位置和卷积组合，并用例子介绍 patch 与 token。尚未讲自注意力计算或运行实验。
 
 ### 2026-12-11：开始设计全景
 
