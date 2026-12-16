@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="690" viewBox="0 0 1440 690">
+<defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10Z" fill="#526780"/></marker></defs>
+<rect width="1440" height="690" fill="#f7f9fc"/>
+<g font-family="PingFang SC, Microsoft YaHei, sans-serif" fill="#172b45">
+<text x="60" y="65" font-size="32" font-weight="700">自注意力：输出位置与信息来源</text>
+<text x="60" y="102" font-size="19" fill="#526780">教学示例：聚焦左上位置 A 的更新；箭头表示信息参与计算</text>
+<text x="90" y="165" font-size="24" font-weight="700">① 道路图片分块</text><text x="555" y="165" font-size="24" font-weight="700">② 输入 token</text><text x="1080" y="165" font-size="24" font-weight="700">③ 输出 token</text>
+<rect x="90" y="200" width="330" height="330" rx="18" fill="#d7e7f2"/>
+<path d="M175 530 L235 200 L275 200 L355 530Z" fill="#647589"/><path d="M250 205 L260 525" stroke="#fff" stroke-width="5" stroke-dasharray="20 17"/>
+<path d="M90 365H420 M255 200V530" stroke="#fff" stroke-width="4"/>
+<g font-size="21" font-weight="700"><text x="110" y="235">A</text><text x="275" y="235">B</text><text x="110" y="400">C</text><text x="275" y="400">D</text></g>
+<path d="M440 365H520" stroke="#8292a5" stroke-width="3" marker-end="url(#arrow)"/>
+<g font-size="28" font-weight="700" text-anchor="middle"><rect x="555" y="200" width="140" height="140" rx="16" fill="#dbecff" stroke="#4388d6" stroke-width="3"/><text x="625" y="281">A</text><rect x="710" y="200" width="140" height="140" rx="16" fill="#fff" stroke="#cbd6e2" stroke-width="2"/><text x="780" y="281">B</text><rect x="555" y="355" width="140" height="140" rx="16" fill="#d8f3e7" stroke="#3b9e77" stroke-width="3"/><text x="625" y="436">C</text><rect x="710" y="355" width="140" height="140" rx="16" fill="#fff" stroke="#cbd6e2" stroke-width="2"/><text x="780" y="436">D</text></g>
+<rect x="1080" y="200" width="140" height="140" rx="16" fill="#e8e2ff" stroke="#7657c5" stroke-width="4"/><text x="1150" y="281" text-anchor="middle" font-size="28" font-weight="700">A′</text>
+<g fill="#fff" stroke="#d3dce6" stroke-width="2"><rect x="1235" y="200" width="140" height="140" rx="16"/><rect x="1080" y="355" width="140" height="140" rx="16"/><rect x="1235" y="355" width="140" height="140" rx="16"/></g><g fill="#8b9aad" font-size="28" text-anchor="middle"><text x="1305" y="281">B′</text><text x="1150" y="436">C′</text><text x="1305" y="436">D′</text></g>
+<path d="M700 270 C850 270 930 232 1065 250" fill="none" stroke="#4388d6" stroke-width="5" marker-end="url(#arrow)"/><path d="M700 425 C855 425 940 330 1065 290" fill="none" stroke="#3b9e77" stroke-width="5" marker-end="url(#arrow)"/>
+<text x="875" y="372" font-size="17" fill="#526780" text-anchor="middle">B、D 也可能参与</text>
+<rect x="90" y="566" width="1285" height="78" rx="14" fill="#e9eff8"/><text x="115" y="599" font-size="20" font-weight="700">A′ 仍对应左上位置；</text><text x="359" y="599" font-size="20">它的数值可以由 A、C 等多个位置的信息共同计算。</text><text x="115" y="626" font-size="16" fill="#526780">箭头仅示意信息流，不表示实际权重或模型一定识别出了道路。</text>
+</g></svg>
